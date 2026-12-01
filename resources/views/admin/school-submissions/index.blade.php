@@ -20,7 +20,7 @@
                 href="{{ route('admin.school-submissions.index', $filter['value'] !== '' ? ['status' => $filter['value']] : []) }}"
                 @class([
                     'inline-flex min-h-[38px] items-center rounded-full px-4 text-xs font-bold transition duration-150',
-                    'bg-primary-700 text-white shadow-xs' => request('status', '') === $filter['value'],
+                    'bg-primary-700 text-white shadow-sm' => request('status', '') === $filter['value'],
                     'bg-white text-ink border border-line hover:bg-primary-50' => request('status', '') !== $filter['value'],
                 ])
             >

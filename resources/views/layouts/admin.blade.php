@@ -16,7 +16,7 @@
             x-show="sidebarOpen"
             x-cloak
             x-transition.opacity
-            class="fixed inset-0 z-40 bg-ink/60 backdrop-blur-xs lg:hidden"
+            class="fixed inset-0 z-40 bg-ink/60 backdrop-blur-sm lg:hidden"
             @click="sidebarOpen = false"
             aria-hidden="true"
         ></div>
@@ -27,8 +27,9 @@
             class="fixed inset-y-0 left-0 z-50 flex w-64 flex-col bg-primary-900 text-cream transition-transform duration-200 lg:static lg:z-auto lg:min-h-screen lg:translate-x-0"
         >
             <div class="flex h-16 items-center justify-between border-b border-white/10 px-6">
-                <a href="{{ route('admin.dashboard') }}" class="font-display text-xl font-bold tracking-tight text-white">
-                    The Nice <span class="text-sunny-400">Park</span>
+                <a href="{{ route('admin.dashboard') }}" class="flex items-center gap-3 font-display text-lg font-bold tracking-tight text-white">
+                    <img src="{{ asset('images/logo.jpg') }}" alt="Logo The Nice Park Rumpin" class="h-9 w-9 rounded-full bg-white object-contain p-0.5">
+                    <span>The Nice <span class="text-sunny-400">Park</span></span>
                 </a>
                 <button type="button" class="text-cream/70 hover:text-white lg:hidden" @click="sidebarOpen = false" aria-label="Tutup menu">
                     <x-ui.icon name="close" class="size-5" />

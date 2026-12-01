@@ -22,8 +22,13 @@
                 {{-- Panel Kiri: primary-900 (Hijau Tua) --}}
                 <section class="bg-primary-900 p-6 text-cream sm:p-8 md:col-span-5 flex flex-col justify-between">
                     <div>
-                        <p class="font-display text-2xl font-bold text-white">The Nice <span class="text-sunny-400">Park</span></p>
-                        <p class="mt-1 text-xs text-cream/70">Wisata Edukasi & Rekreasi Rumpin</p>
+                        <div class="flex items-center gap-3">
+                            <img src="{{ asset('images/logo.jpg') }}" alt="Logo The Nice Park Rumpin" class="h-11 w-11 rounded-full bg-white object-contain p-0.5">
+                            <div>
+                                <p class="font-display text-2xl font-bold text-white">The Nice <span class="text-sunny-400">Park</span></p>
+                                <p class="text-xs text-cream/80">Wisata Edukasi & Rekreasi Rumpin</p>
+                            </div>
+                        </div>
 
                         <div class="mt-8">
                             <span class="text-xs font-semibold uppercase tracking-wider text-sunny-400">Kode E-Ticket</span>
@@ -69,7 +74,7 @@
                     </div>
 
                     <div class="mt-6 flex flex-col items-center justify-center border-t border-line pt-6">
-                        <div class="rounded-xl border border-line p-2 bg-white shadow-xs">
+                        <div class="rounded-xl border border-line p-2 bg-white shadow-sm">
                             {!! \SimpleSoftwareIO\QrCode\Facades\QrCode::format('svg')->size(130)->generate($order->eTicket->ticket_code) !!}
                         </div>
                         <p class="mt-2 text-center text-xs text-ink-soft">Arahkan QR code ke pemindai di pintu masuk taman.</p>

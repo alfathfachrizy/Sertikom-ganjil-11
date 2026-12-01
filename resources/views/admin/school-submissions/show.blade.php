@@ -95,7 +95,7 @@
                         role="dialog"
                         aria-modal="true"
                     >
-                        <div class="fixed inset-0 bg-ink/60 backdrop-blur-xs" @click="rejectModalOpen = false"></div>
+                        <div class="fixed inset-0 bg-ink/60 backdrop-blur-sm" @click="rejectModalOpen = false"></div>
                         <div class="relative mx-auto max-w-lg rounded-2xl border border-line bg-white p-6 sm:p-8 shadow-md">
                             <h3 class="font-display text-xl font-bold text-ink">Tolak Pengajuan Sekolah</h3>
                             <p class="mt-2 text-sm text-ink-soft">Tuliskan alasan penolakan secara jelas agar pemohon dapat mengetahuinya.</p>

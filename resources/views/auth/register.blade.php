@@ -1,6 +1,6 @@
 <x-guest-layout>
     <div class="mb-6 text-center">
-        <h1 class="font-display text-2xl font-bold text-ink sm:text-3xl">Daftar Akun Baru</h1>
+        <h1 class="font-display text-2xl font-bold text-ink">Daftar akun baru</h1>
         <p class="mt-1 text-sm text-ink-soft">Buat akun untuk memesan tiket dan mengajukan paket sekolah.</p>
     </div>
 

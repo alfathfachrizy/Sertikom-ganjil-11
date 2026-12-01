@@ -1,6 +1,6 @@
 <x-guest-layout>
     <div class="mb-6 text-center">
-        <h1 class="font-display text-2xl font-bold text-ink sm:text-3xl">Verifikasi Alamat Email</h1>
+        <h1 class="font-display text-2xl font-bold text-ink">Verifikasi alamat email</h1>
         <p class="mt-2 text-sm text-ink-soft leading-relaxed">
             Terima kasih telah mendaftar! Sebelum mulai, silakan verifikasi alamat email Anda melalui tautan yang baru saja kami kirimkan.
         </p>

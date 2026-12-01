@@ -1,6 +1,6 @@
 <x-guest-layout>
     <div class="mb-6 text-center">
-        <h1 class="font-display text-2xl font-bold text-ink sm:text-3xl">Konfirmasi Kata Sandi</h1>
+        <h1 class="font-display text-2xl font-bold text-ink">Konfirmasi kata sandi</h1>
         <p class="mt-1 text-sm text-ink-soft">Ini adalah area aman aplikasi. Harap konfirmasi kata sandi Anda sebelum melanjutkan.</p>
     </div>
 

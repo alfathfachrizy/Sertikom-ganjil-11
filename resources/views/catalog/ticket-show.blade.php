@@ -21,7 +21,7 @@
                         <x-ui.icon name="ticket" class="size-3.5 text-primary-600" />
                         <span>Tiket Masuk Reguler</span>
                     </span>
-                    <h1 class="mt-3 font-display text-3xl font-bold text-ink sm:text-4xl">{{ $ticket->name }}</h1>
+                    <h1 class="mt-4 font-display text-2xl font-bold text-ink sm:text-4xl">{{ $ticket->name }}</h1>
                     
                     <div class="mt-6">
                         <h2 class="text-sm font-bold uppercase tracking-wider text-ink-soft">Deskripsi Tiket</h2>
@@ -63,7 +63,7 @@
                     <h3 class="font-display text-lg font-bold text-ink">Ringkasan Pembelian</h3>
                     <div class="mt-4 rounded-xl bg-cream p-4 border border-line">
                         <span class="text-xs text-ink-soft">Harga tiket per orang</span>
-                        <p class="font-display text-3xl font-bold text-primary-700">Rp {{ number_format($ticket->price, 0, ',', '.') }}</p>
+                        <p class="font-display text-2xl font-bold text-primary-700">Rp {{ number_format($ticket->price, 0, ',', '.') }}</p>
                     </div>
 
                     <div class="mt-6">

@@ -1,6 +1,6 @@
 <x-guest-layout>
     <div class="mb-6 text-center">
-        <h1 class="font-display text-2xl font-bold text-ink sm:text-3xl">Selamat Datang Kembali</h1>
+        <h1 class="font-display text-2xl font-bold text-ink">Selamat datang kembali</h1>
         <p class="mt-1 text-sm text-ink-soft">Masuk ke akun Anda untuk melihat atau memesan tiket.</p>
     </div>
 

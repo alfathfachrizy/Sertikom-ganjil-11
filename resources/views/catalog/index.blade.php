@@ -3,81 +3,65 @@
 @section('title', 'Beranda')
 
 @section('content')
-    {{-- Hero Section dengan Background Foto + Dark Overlay Elegan --}}
-    <section class="relative isolate overflow-hidden border-b border-primary-950 bg-primary-950">
-        {{-- Gambar Latar Belakang --}}
-        <img
-            src="{{ asset('images/hero-banner.jpg') }}"
-            alt="The Nice Park Rumpin"
-            class="absolute inset-0 -z-20 h-full w-full object-cover object-center filter brightness-60"
-        >
-
-        {{-- Lapisan Dark Gradient Overlay: memastikan teks sangat jelas dan kontras tinggi --}}
-        <div class="absolute inset-0 -z-10 bg-gradient-to-r from-primary-950/95 via-primary-950/80 to-primary-900/60" aria-hidden="true"></div>
-
-        <div class="relative mx-auto grid max-w-6xl grid-cols-1 items-center gap-12 px-4 py-16 sm:px-6 md:py-24 lg:grid-cols-12 lg:px-8">
+    {{-- Hero Section: Dua kolom di desktop di atas latar primary-50 --}}
+    <section class="border-b border-line bg-primary-50">
+        <div class="mx-auto grid max-w-6xl grid-cols-1 items-center gap-12 px-4 py-12 sm:px-6 md:py-20 lg:grid-cols-12 lg:px-8">
             {{-- Konten Utama Hero (Kiri) --}}
             <div class="lg:col-span-7">
-                <span class="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3.5 py-1 text-xs font-bold text-sunny-300 backdrop-blur-md border border-white/15 shadow-xs">
-                    <x-ui.icon name="sun" class="size-3.5 text-sunny-400" />
-                    <span>Wisata Edukasi & Rekreasi Keluarga</span>
+                <span class="inline-flex items-center gap-2 rounded-full border border-line bg-white px-4 py-1.5 text-sm font-semibold text-primary-900 shadow-sm">
+                    <x-ui.icon name="sun" class="size-4 text-primary-600" />
+                    <span>Wisata Edukasi &amp; Rekreasi Keluarga</span>
                 </span>
 
-                <h1 class="mt-5 font-display text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl leading-[1.15]">
-                    Main sepuasnya di <span class="text-sunny-400">The Nice Park</span> Rumpin!
+                <h1 class="mt-6 font-display text-4xl font-bold leading-tight tracking-tight text-primary-900 md:text-5xl">
+                    Main sepuasnya di The Nice Park Rumpin
                 </h1>
 
-                <p class="mt-5 max-w-xl text-base text-cream/90 sm:text-lg leading-relaxed">
-                    Nikmati sensasi Rainbow Slide, taman bermain anak yang luas, dan serunya interaksi satwa di alam terbuka yang asri dan ramah keluarga.
+                <p class="mt-4 max-w-prose text-base leading-relaxed text-ink-soft sm:text-lg">
+                    Nikmati wahana Rainbow Slide, taman bermain anak yang luas, dan interaksi satwa di Mini Zoo bersama keluarga atau rombongan sekolah.
                 </p>
 
                 <div class="mt-8 flex flex-wrap items-center gap-4">
-                    <x-ui.button href="#tiket" class="shadow-md">
-                        <x-ui.icon name="ticket" class="size-4" />
-                        <span>Pesan Tiket Sekarang</span>
+                    <x-ui.button href="#tiket">
+                        <x-ui.icon name="ticket" class="size-5" />
+                        <span>Pesan tiket sekarang</span>
                     </x-ui.button>
-                    <x-ui.button variant="secondary" href="#paket-sekolah" class="shadow-md">
-                        <x-ui.icon name="school" class="size-4" />
-                        <span>Paket Rombongan Sekolah</span>
+                    <x-ui.button variant="secondary" href="#paket-sekolah">
+                        <x-ui.icon name="school" class="size-5" />
+                        <span>Paket rombongan sekolah</span>
                     </x-ui.button>
                 </div>
             </div>
 
-            {{-- Kartu Info Cepat Floating di Kanan (Glassmorphism Halus) --}}
+            {{-- Panel Visual Kanan: Bentuk geometris sederhana --}}
             <div class="lg:col-span-5">
-                <div class="rounded-2xl border border-white/15 bg-white/10 p-6 sm:p-7 shadow-lg backdrop-blur-md">
-                    <div class="space-y-4">
-                        <div class="rounded-xl border border-white/20 bg-white/95 p-5 shadow-sm text-ink">
-                            <span class="text-xs font-bold uppercase tracking-wider text-ink-soft">Tiket Masuk Reguler</span>
-                            <div class="mt-1.5 flex items-baseline gap-2">
-                                <span class="font-display text-3xl font-bold text-primary-700">Mulai Rp 35.000</span>
-                                <span class="text-xs font-semibold text-ink-soft">/ orang</span>
-                            </div>
-                            <p class="mt-2 text-xs text-ink-soft leading-relaxed">Sudah termasuk akses area taman terbuka, mini zoo, dan spot foto asri.</p>
+                <div class="rounded-2xl border border-line bg-white p-6 shadow-sm space-y-4">
+                    <div class="flex items-center gap-4 rounded-xl border border-line bg-cream p-4">
+                        <img src="{{ asset('images/logo.jpg') }}" alt="Logo The Nice Park Rumpin" class="h-16 w-16 shrink-0 rounded-full border border-line bg-white object-contain p-1">
+                        <div class="min-w-0">
+                            <span class="text-sm font-semibold text-ink-soft">Tiket masuk reguler</span>
+                            <p class="font-display text-2xl font-bold text-primary-700">Mulai Rp 35.000</p>
+                            <p class="text-sm text-ink-soft">per pengunjung</p>
                         </div>
+                    </div>
 
-                        <div class="rounded-xl border border-white/15 bg-primary-900/80 p-4 text-cream backdrop-blur-xs">
-                            <div class="flex items-center gap-3">
-                                <div class="flex size-10 shrink-0 items-center justify-center rounded-xl bg-sunny-400/20 text-sunny-300">
-                                    <x-ui.icon name="clock" class="size-5" />
-                                </div>
-                                <div class="min-w-0 flex-1">
-                                    <p class="text-sm font-bold text-white">Buka Setiap Hari</p>
-                                    <p class="text-xs text-cream/80">Weekday 09.00–17.45 &bull; Weekend 08.00–17.45 WIB</p>
-                                </div>
-                            </div>
+                    <div class="flex items-center gap-4 rounded-xl border border-line bg-primary-900 p-4 text-cream">
+                        <div class="flex size-11 shrink-0 items-center justify-center rounded-xl bg-primary-700 text-sunny-400">
+                            <x-ui.icon name="clock" class="size-5" />
                         </div>
+                        <div class="min-w-0 flex-1">
+                            <p class="text-base font-bold text-white">Buka setiap hari</p>
+                            <p class="text-sm text-cream/90">Weekday 09.00–17.45 &bull; Weekend 08.00–17.45 WIB</p>
+                        </div>
+                    </div>
 
-                        <div class="rounded-xl border border-white/15 bg-primary-900/80 p-4 text-cream backdrop-blur-xs">
-                            <div class="flex items-center gap-3">
-                                <div class="flex size-10 shrink-0 items-center justify-center rounded-xl bg-primary-600/30 text-primary-200">
-                                    <x-ui.icon name="map-pin" class="size-5" />
-                                </div>
-                                <div class="min-w-0 flex-1">
-                                    <p class="text-sm font-bold text-white">Lokasi Wisata</p>
-                                    <p class="text-xs text-cream/80 truncate">Kp Cisirung, Kec. Rumpin, Kab. Bogor</p>
-                                </div>
-                            </div>
+                    <div class="flex items-center gap-4 rounded-xl border border-line bg-sunny-100 p-4 text-ink">
+                        <div class="flex size-11 shrink-0 items-center justify-center rounded-xl bg-sunny-400 text-ink">
+                            <x-ui.icon name="users" class="size-5" />
+                        </div>
+                        <div class="min-w-0 flex-1">
+                            <p class="text-base font-bold text-ink">Diskon rombongan sekolah</p>
+                            <p class="text-sm text-ink-soft">Minimal 20 peserta per kunjungan</p>
                         </div>
                     </div>
                 </div>
@@ -90,64 +74,64 @@
         <div class="mx-auto max-w-6xl px-4 py-6 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 divide-y divide-line sm:grid-cols-3 sm:divide-x sm:divide-y-0">
                 <div class="flex items-center gap-3 py-3 sm:px-4 sm:py-0">
-                    <div class="flex size-9 shrink-0 items-center justify-center rounded-lg bg-primary-50 text-primary-700">
+                    <div class="flex size-10 shrink-0 items-center justify-center rounded-xl bg-primary-50 text-primary-700">
                         <x-ui.icon name="clock" class="size-5" />
                     </div>
                     <div>
-                        <p class="text-xs font-semibold uppercase tracking-wider text-ink-soft">Jam Kunjungan</p>
-                        <p class="text-sm font-bold text-ink">Weekday 09.00–17.45 &bull; Weekend 08.00</p>
+                        <p class="text-sm font-semibold text-ink-soft">Jam operasional</p>
+                        <p class="text-sm font-bold text-ink">Weekday 09.00–17.45 &bull; Weekend 08.00–17.45</p>
                     </div>
                 </div>
 
                 <div class="flex items-center gap-3 py-3 sm:px-4 sm:py-0">
-                    <div class="flex size-9 shrink-0 items-center justify-center rounded-lg bg-primary-50 text-primary-700">
+                    <div class="flex size-10 shrink-0 items-center justify-center rounded-xl bg-primary-50 text-primary-700">
                         <x-ui.icon name="map-pin" class="size-5" />
                     </div>
                     <div>
-                        <p class="text-xs font-semibold uppercase tracking-wider text-ink-soft">Lokasi Taman</p>
-                        <p class="text-sm font-bold text-ink">Kp Cisirung, Rumpin, Bogor 16350</p>
+                        <p class="text-sm font-semibold text-ink-soft">Lokasi taman</p>
+                        <p class="text-sm font-bold text-ink">Kp Cisirung, Kec. Rumpin, Kab. Bogor 16350</p>
                     </div>
                 </div>
 
                 <div class="flex items-center gap-3 py-3 sm:px-4 sm:py-0">
-                    <div class="flex size-9 shrink-0 items-center justify-center rounded-lg bg-primary-50 text-primary-700">
+                    <div class="flex size-10 shrink-0 items-center justify-center rounded-xl bg-primary-50 text-primary-700">
                         <x-ui.icon name="users" class="size-5" />
                     </div>
                     <div>
-                        <p class="text-xs font-semibold uppercase tracking-wider text-ink-soft">Paket Sekolah</p>
-                        <p class="text-sm font-bold text-ink">Rombongan minimal 20 orang</p>
+                        <p class="text-sm font-semibold text-ink-soft">Rombongan sekolah</p>
+                        <p class="text-sm font-bold text-ink">Minimal 20 orang peserta</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    {{-- Section Wahana (Daftar teks + ikon bersih) --}}
-    <section class="mx-auto max-w-6xl px-4 py-12 sm:px-6 md:py-16 lg:px-8">
+    {{-- Section Wahana (Baris teks + ikon bersih) --}}
+    <section class="mx-auto max-w-6xl px-4 py-12 sm:px-6 md:py-20 lg:px-8">
         <x-ui.section-heading
-            title="Wahana & Fasilitas Utama"
-            description="Berbagai pilihan aktivitas seru yang dirancang khusus untuk kenyamanan keluarga dan siswa."
+            title="Wahana dan fasilitas utama"
+            description="Pilihan aktivitas luar ruangan untuk keluarga dan kunjungan edukasi sekolah."
         />
 
         <div class="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
             @foreach ([
-                ['rainbow-slide.webp', 'ticket', 'Rainbow Slide', 'Seluncuran warna-warni yang memacu keceriaan seluruh pengunjung.'],
-                ['mini-zoo.webp', 'users', 'Mini Zoo', 'Area interaksi satwa jinak yang aman dan edukatif bagi anak-anak.'],
-                ['playground.jpg', 'sparkles', 'Playground', 'Area bermain terbuka dengan fasilitas ramah balita hingga anak-anak.'],
-                ['kuliner.webp', 'sun', 'Area Kuliner', 'Pusat jajanan dan santapan keluarga yang higienis dan terjangkau.'],
+                ['rainbow-slide.webp', 'ticket', 'Rainbow Slide', 'Seluncuran warna-warni untuk anak dan dewasa.'],
+                ['mini-zoo.webp', 'users', 'Mini Zoo', 'Area interaksi satwa jinak yang aman dan edukatif.'],
+                ['playground.jpg', 'sparkles', 'Playground', 'Taman bermain terbuka dengan fasilitas ramah anak.'],
+                ['kuliner.webp', 'sun', 'Area Kuliner', 'Pilihan jajanan dan santapan keluarga di area taman.'],
             ] as [$image, $icon, $title, $description])
-                <div class="group flex flex-col overflow-hidden rounded-2xl border border-line bg-white shadow-sm transition hover:border-primary-200">
-                    <div class="relative h-44 w-full overflow-hidden bg-primary-50">
+                <div class="flex flex-col overflow-hidden rounded-2xl border border-line bg-white shadow-sm transition duration-150 hover:border-primary-100">
+                    <div class="h-44 w-full overflow-hidden bg-primary-50">
                         <img
                             src="{{ asset('images/' . $image) }}"
                             alt="{{ $title }}"
-                            class="h-full w-full object-cover transition duration-300 group-hover:scale-105"
+                            class="h-full w-full object-cover"
                             loading="lazy"
                         >
                     </div>
-                    <div class="flex flex-1 flex-col p-5">
-                        <div class="flex items-center gap-2">
-                            <div class="flex size-7 items-center justify-center rounded-lg bg-primary-50 text-primary-700">
+                    <div class="flex flex-1 flex-col p-6">
+                        <div class="flex items-center gap-3">
+                            <div class="flex size-9 shrink-0 items-center justify-center rounded-xl bg-primary-50 text-primary-600">
                                 <x-ui.icon :name="$icon" class="size-4" />
                             </div>
                             <h3 class="font-display text-lg font-bold text-ink">{{ $title }}</h3>
@@ -160,39 +144,49 @@
     </section>
 
     {{-- Section Tiket Masuk --}}
-    <section id="tiket" class="scroll-mt-20 border-y border-line bg-primary-50/50 py-12 md:py-16">
+    <section id="tiket" class="scroll-mt-20 border-y border-line bg-primary-50 py-12 md:py-20">
         <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-                <x-ui.section-heading
-                    title="Pilihan Tiket Masuk"
-                    description="Pesan tiket masuk reguler secara online untuk akses masuk lebih cepat tanpa antre."
-                />
-            </div>
+            <x-ui.section-heading
+                title="Pilihan tiket masuk"
+                description="Pesan tiket masuk reguler secara online untuk akses masuk lebih cepat tanpa antre."
+            />
 
             @if ($tickets->isNotEmpty())
                 <div class="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
                     @foreach ($tickets as $ticket)
-                        <div class="flex flex-col rounded-2xl border border-line bg-white p-6 shadow-sm transition hover:border-primary-100">
-                            <div class="flex items-center justify-between">
-                                <span class="inline-flex items-center gap-1 rounded-full bg-primary-50 px-2.5 py-0.5 text-xs font-semibold text-primary-800">
-                                    <x-ui.icon name="ticket" class="size-3.5 text-primary-600" />
-                                    <span>Tiket Masuk</span>
-                                </span>
-                            </div>
-                            <h3 class="mt-4 font-display text-xl font-bold text-ink">{{ $ticket->name }}</h3>
-                            <p class="mt-2 line-clamp-2 text-sm text-ink-soft leading-relaxed">{{ $ticket->description }}</p>
-
-                            <div class="mt-6 pt-4 border-t border-line">
-                                <span class="text-xs text-ink-soft">Harga tiket</span>
-                                <p class="font-display text-2xl font-bold text-primary-700">
-                                    Rp {{ number_format($ticket->price, 0, ',', '.') }}
-                                </p>
+                        <article class="flex flex-col overflow-hidden rounded-2xl border border-line bg-white shadow-sm transition duration-150 hover:border-primary-100">
+                            {{-- Bagian Atas Tiket (Stub primary-900 seperti E-Ticket) --}}
+                            <div class="bg-primary-900 px-6 py-4 text-cream">
+                                <div class="flex items-center justify-between gap-2">
+                                    <span class="inline-flex items-center gap-1.5 text-sm font-semibold text-sunny-400">
+                                        <x-ui.icon name="ticket" class="size-4" />
+                                        <span>Tiket masuk</span>
+                                    </span>
+                                    <span class="font-mono text-sm font-bold text-cream/80">THE NICE PARK</span>
+                                </div>
+                                <h3 class="mt-2 font-display text-lg font-bold text-white">{{ $ticket->name }}</h3>
                             </div>
 
-                            <div class="mt-auto pt-6">
-                                <x-ui.button :href="route('catalog.ticket', $ticket)" class="w-full">Lihat Rincian</x-ui.button>
+                            {{-- Garis Sobekan Putus-Putus + Lubang Sobekan Samping --}}
+                            <div class="relative flex flex-1 flex-col border-t-2 border-dashed border-line bg-white p-6">
+                                <span class="pointer-events-none absolute -left-3 -top-3 size-6 rounded-full border border-line bg-primary-50" aria-hidden="true"></span>
+                                <span class="pointer-events-none absolute -right-3 -top-3 size-6 rounded-full border border-line bg-primary-50" aria-hidden="true"></span>
+
+                                <p class="line-clamp-2 text-sm leading-relaxed text-ink-soft">{{ $ticket->description }}</p>
+
+                                <div class="mt-6 border-t border-line pt-4">
+                                    <span class="text-sm text-ink-soft">Harga tiket</span>
+                                    <div class="flex items-baseline gap-1">
+                                        <span class="font-display text-2xl font-bold text-primary-700">Rp {{ number_format($ticket->price, 0, ',', '.') }}</span>
+                                        <span class="text-sm text-ink-soft">/ orang</span>
+                                    </div>
+                                </div>
+
+                                <div class="mt-auto pt-6">
+                                    <x-ui.button :href="route('catalog.ticket', $ticket)" class="w-full">Lihat rincian</x-ui.button>
+                                </div>
                             </div>
-                        </div>
+                        </article>
                     @endforeach
                 </div>
             @else
@@ -204,13 +198,13 @@
     </section>
 
     {{-- Section Paket Sekolah --}}
-    <section id="paket-sekolah" class="scroll-mt-20 mx-auto max-w-6xl px-4 py-12 sm:px-6 md:py-16 lg:px-8">
+    <section id="paket-sekolah" class="scroll-mt-20 mx-auto max-w-6xl px-4 py-12 sm:px-6 md:py-20 lg:px-8">
         <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
             <x-ui.section-heading
-                title="Paket Rombongan Sekolah"
+                title="Paket rombongan sekolah"
                 description="Program kunjungan edukatif luar ruangan dengan harga khusus untuk rombongan sekolah."
             />
-            <span class="inline-flex items-center gap-1 rounded-full bg-sunny-100 px-3 py-1 text-xs font-semibold text-ink border border-line">
+            <span class="inline-flex shrink-0 items-center gap-2 rounded-full border border-line bg-sunny-100 px-4 py-1.5 text-sm font-semibold text-ink">
                 <x-ui.icon name="school" class="size-4 text-primary-900" />
                 <span>Minimal 20 peserta</span>
             </span>
@@ -219,30 +213,39 @@
         @if ($packages->isNotEmpty())
             <div class="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
                 @foreach ($packages as $package)
-                    <div class="flex flex-col rounded-2xl border border-line bg-white p-6 shadow-sm transition hover:border-primary-100">
-                        <div class="flex items-center justify-between">
-                            <span class="inline-flex items-center gap-1 rounded-full bg-primary-50 px-2.5 py-0.5 text-xs font-semibold text-primary-800">
-                                <x-ui.icon name="school" class="size-3.5 text-primary-600" />
-                                <span>Paket Sekolah</span>
-                            </span>
-                            <span class="text-xs text-ink-soft">Min. {{ $package->min_participants }} anak</span>
+                    <article class="flex flex-col overflow-hidden rounded-2xl border border-line bg-white shadow-sm transition duration-150 hover:border-primary-100">
+                        {{-- Bagian Atas Tiket (Stub primary-900 seperti E-Ticket) --}}
+                        <div class="bg-primary-900 px-6 py-4 text-cream">
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="inline-flex items-center gap-1.5 text-sm font-semibold text-sunny-400">
+                                    <x-ui.icon name="school" class="size-4" />
+                                    <span>Paket sekolah</span>
+                                </span>
+                                <span class="rounded-full bg-sunny-100 px-2.5 py-0.5 text-xs font-bold text-ink">Min. {{ $package->min_participants }} anak</span>
+                            </div>
+                            <h3 class="mt-2 font-display text-lg font-bold text-white">{{ $package->name }}</h3>
                         </div>
 
-                        <h3 class="mt-4 font-display text-xl font-bold text-ink">{{ $package->name }}</h3>
-                        <p class="mt-2 line-clamp-2 text-sm text-ink-soft leading-relaxed">{{ $package->description }}</p>
+                        {{-- Garis Sobekan Putus-Putus + Lubang Sobekan Samping --}}
+                        <div class="relative flex flex-1 flex-col border-t-2 border-dashed border-line bg-white p-6">
+                            <span class="pointer-events-none absolute -left-3 -top-3 size-6 rounded-full border border-line bg-cream" aria-hidden="true"></span>
+                            <span class="pointer-events-none absolute -right-3 -top-3 size-6 rounded-full border border-line bg-cream" aria-hidden="true"></span>
 
-                        <div class="mt-6 pt-4 border-t border-line">
-                            <span class="text-xs text-ink-soft">Biaya per peserta</span>
-                            <div class="flex items-baseline gap-1">
-                                <span class="font-display text-2xl font-bold text-primary-700">Rp {{ number_format($package->price_per_participant, 0, ',', '.') }}</span>
-                                <span class="text-xs text-ink-soft">/ peserta</span>
+                            <p class="line-clamp-2 text-sm leading-relaxed text-ink-soft">{{ $package->description }}</p>
+
+                            <div class="mt-6 border-t border-line pt-4">
+                                <span class="text-sm text-ink-soft">Biaya per peserta</span>
+                                <div class="flex items-baseline gap-1">
+                                    <span class="font-display text-2xl font-bold text-primary-700">Rp {{ number_format($package->price_per_participant, 0, ',', '.') }}</span>
+                                    <span class="text-sm text-ink-soft">/ peserta</span>
+                                </div>
+                            </div>
+
+                            <div class="mt-auto pt-6">
+                                <x-ui.button :href="route('catalog.package', $package)" class="w-full">Pelajari paket</x-ui.button>
                             </div>
                         </div>
-
-                        <div class="mt-auto pt-6">
-                            <x-ui.button :href="route('catalog.package', $package)" class="w-full">Pelajari Paket</x-ui.button>
-                        </div>
-                    </div>
+                    </article>
                 @endforeach
             </div>
         @else
@@ -252,75 +255,73 @@
         @endif
     </section>
 
-    {{-- Section Cara Memesan (Dua alur langkah bernomor ringan) --}}
-    <section class="border-t border-line bg-cream py-12 md:py-16">
+    {{-- Section Cara Memesan (Daftar langkah bernomor ringan) --}}
+    <section class="border-t border-line bg-primary-50 py-12 md:py-20">
         <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
             <x-ui.section-heading
-                title="Panduan Pemesanan"
-                description="Alur mudah pemesanan tiket reguler maupun pengajuan kunjungan rombongan sekolah."
+                title="Cara memesan"
+                description="Alur pemesanan tiket reguler maupun pengajuan kunjungan rombongan sekolah."
             />
 
-            <div class="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2">
-                {{-- Alur Tiket Umum --}}
+            <div class="mt-8 grid grid-cols-1 gap-8 md:grid-cols-2">
                 <div class="rounded-2xl border border-line bg-white p-6 shadow-sm">
-                    <h3 class="font-display text-lg font-bold text-ink flex items-center gap-2">
+                    <h3 class="flex items-center gap-2 font-display text-lg font-bold text-ink">
                         <x-ui.icon name="ticket" class="size-5 text-primary-600" />
-                        <span>Pemesanan Tiket Umum</span>
+                        <span>Pemesanan tiket umum</span>
                     </h3>
-                    <div class="mt-6 space-y-4">
-                        <div class="flex items-start gap-3">
-                            <span class="flex size-7 shrink-0 items-center justify-center rounded-full bg-primary-50 font-bold text-xs text-primary-700">1</span>
+                    <ol class="mt-6 space-y-4">
+                        <li class="flex items-start gap-3">
+                            <span class="flex size-8 shrink-0 items-center justify-center rounded-full bg-primary-100 text-sm font-bold text-primary-900">1</span>
                             <div>
-                                <p class="text-sm font-bold text-ink">Pilih Tiket & Tanggal</p>
-                                <p class="text-xs text-ink-soft leading-relaxed">Tentukan jenis tiket, jumlah tiket, dan tanggal kedatangan Anda.</p>
+                                <p class="text-base font-bold text-ink">Pilih tiket dan tanggal</p>
+                                <p class="text-sm leading-relaxed text-ink-soft">Tentukan jenis tiket, jumlah pengunjung, dan tanggal kedatangan Anda.</p>
                             </div>
-                        </div>
-                        <div class="flex items-start gap-3">
-                            <span class="flex size-7 shrink-0 items-center justify-center rounded-full bg-primary-50 font-bold text-xs text-primary-700">2</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="flex size-8 shrink-0 items-center justify-center rounded-full bg-primary-100 text-sm font-bold text-primary-900">2</span>
                             <div>
-                                <p class="text-sm font-bold text-ink">Bayar Instan</p>
-                                <p class="text-xs text-ink-soft leading-relaxed">Selesaikan transaksi aman menggunakan metode pembayaran Midtrans.</p>
+                                <p class="text-base font-bold text-ink">Bayar online</p>
+                                <p class="text-sm leading-relaxed text-ink-soft">Selesaikan transaksi melalui metode pembayaran Midtrans.</p>
                             </div>
-                        </div>
-                        <div class="flex items-start gap-3">
-                            <span class="flex size-7 shrink-0 items-center justify-center rounded-full bg-primary-50 font-bold text-xs text-primary-700">3</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="flex size-8 shrink-0 items-center justify-center rounded-full bg-primary-100 text-sm font-bold text-primary-900">3</span>
                             <div>
-                                <p class="text-sm font-bold text-ink">Terima E-Ticket</p>
-                                <p class="text-xs text-ink-soft leading-relaxed">E-ticket langsung terbit dengan QR code untuk dipindai di pintu masuk.</p>
+                                <p class="text-base font-bold text-ink">Terima e-ticket</p>
+                                <p class="text-sm leading-relaxed text-ink-soft">E-ticket langsung terbit dengan QR code untuk dipindai di pintu masuk.</p>
                             </div>
-                        </div>
-                    </div>
+                        </li>
+                    </ol>
                 </div>
 
-                {{-- Alur Paket Sekolah --}}
                 <div class="rounded-2xl border border-line bg-white p-6 shadow-sm">
-                    <h3 class="font-display text-lg font-bold text-ink flex items-center gap-2">
+                    <h3 class="flex items-center gap-2 font-display text-lg font-bold text-ink">
                         <x-ui.icon name="school" class="size-5 text-primary-600" />
-                        <span>Pengajuan Paket Sekolah</span>
+                        <span>Pengajuan paket sekolah</span>
                     </h3>
-                    <div class="mt-6 space-y-4">
-                        <div class="flex items-start gap-3">
-                            <span class="flex size-7 shrink-0 items-center justify-center rounded-full bg-sunny-100 font-bold text-xs text-ink">1</span>
+                    <ol class="mt-6 space-y-4">
+                        <li class="flex items-start gap-3">
+                            <span class="flex size-8 shrink-0 items-center justify-center rounded-full bg-sunny-100 text-sm font-bold text-ink">1</span>
                             <div>
-                                <p class="text-sm font-bold text-ink">Isi Formulir Rombongan</p>
-                                <p class="text-xs text-ink-soft leading-relaxed">Kirimkan nama sekolah, kontak penanggung jawab, dan estimasi peserta.</p>
+                                <p class="text-base font-bold text-ink">Isi formulir rombongan</p>
+                                <p class="text-sm leading-relaxed text-ink-soft">Kirimkan nama sekolah, kontak penanggung jawab, dan jumlah peserta.</p>
                             </div>
-                        </div>
-                        <div class="flex items-start gap-3">
-                            <span class="flex size-7 shrink-0 items-center justify-center rounded-full bg-sunny-100 font-bold text-xs text-ink">2</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="flex size-8 shrink-0 items-center justify-center rounded-full bg-sunny-100 text-sm font-bold text-ink">2</span>
                             <div>
-                                <p class="text-sm font-bold text-ink">Konfirmasi Admin</p>
-                                <p class="text-xs text-ink-soft leading-relaxed">Admin memeriksa ketersediaan slot kunjungan rombongan Anda.</p>
+                                <p class="text-base font-bold text-ink">Konfirmasi admin</p>
+                                <p class="text-sm leading-relaxed text-ink-soft">Admin memeriksa ketersediaan jadwal kunjungan rombongan Anda.</p>
                             </div>
-                        </div>
-                        <div class="flex items-start gap-3">
-                            <span class="flex size-7 shrink-0 items-center justify-center rounded-full bg-sunny-100 font-bold text-xs text-ink">3</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="flex size-8 shrink-0 items-center justify-center rounded-full bg-sunny-100 text-sm font-bold text-ink">3</span>
                             <div>
-                                <p class="text-sm font-bold text-ink">Pelunasan & E-Ticket</p>
-                                <p class="text-xs text-ink-soft leading-relaxed">Setelah disetujui, selesaikan pembayaran dan e-ticket rombongan terbit.</p>
+                                <p class="text-base font-bold text-ink">Pelunasan dan e-ticket</p>
+                                <p class="text-sm leading-relaxed text-ink-soft">Setelah disetujui, selesaikan pembayaran dan e-ticket rombongan terbit.</p>
                             </div>
-                        </div>
-                    </div>
+                        </li>
+                    </ol>
                 </div>
             </div>
         </div>

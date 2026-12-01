@@ -1,6 +1,6 @@
 <x-guest-layout>
     <div class="mb-6 text-center">
-        <h1 class="font-display text-2xl font-bold text-ink sm:text-3xl">Lupa Kata Sandi?</h1>
+        <h1 class="font-display text-2xl font-bold text-ink">Lupa kata sandi?</h1>
         <p class="mt-1 text-sm text-ink-soft">Masukkan email Anda, kami akan mengirimkan tautan untuk mengatur ulang kata sandi.</p>
     </div>
 

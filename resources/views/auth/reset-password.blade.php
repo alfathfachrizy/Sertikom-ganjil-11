@@ -1,6 +1,6 @@
 <x-guest-layout>
     <div class="mb-6 text-center">
-        <h1 class="font-display text-2xl font-bold text-ink sm:text-3xl">Atur Ulang Kata Sandi</h1>
+        <h1 class="font-display text-2xl font-bold text-ink">Atur ulang kata sandi</h1>
         <p class="mt-1 text-sm text-ink-soft">Silakan buat kata sandi baru untuk mengamankan akun Anda.</p>
     </div>
 

@@ -63,7 +63,7 @@
             {{-- Tampilan Mobile: Kartu Ringkas --}}
             <div class="mt-6 space-y-4 md:hidden">
                 @foreach ($orders as $order)
-                    <div class="rounded-2xl border border-line bg-white p-5 shadow-sm space-y-3">
+                    <div class="rounded-2xl border border-line bg-white p-4 shadow-sm space-y-3">
                         <div class="flex items-center justify-between border-b border-line pb-3">
                             <span class="font-bold text-ink">{{ $order->order_code }}</span>
                             <x-ui.status-badge :status="$order->status" />

@@ -27,7 +27,7 @@
                         </span>
                     </div>
 
-                    <h1 class="mt-3 font-display text-3xl font-bold text-ink sm:text-4xl">{{ $package->name }}</h1>
+                    <h1 class="mt-4 font-display text-2xl font-bold text-ink sm:text-4xl">{{ $package->name }}</h1>
 
                     <div class="mt-6">
                         <h2 class="text-sm font-bold uppercase tracking-wider text-ink-soft">Deskripsi Program</h2>
@@ -90,7 +90,7 @@
                     <div class="mt-4 rounded-xl bg-cream p-4 border border-line">
                         <span class="text-xs text-ink-soft">Biaya per peserta</span>
                         <div class="flex items-baseline gap-1">
-                            <span class="font-display text-3xl font-bold text-primary-700">Rp {{ number_format($package->price_per_participant, 0, ',', '.') }}</span>
+                            <span class="font-display text-2xl font-bold text-primary-700">Rp {{ number_format($package->price_per_participant, 0, ',', '.') }}</span>
                             <span class="text-xs text-ink-soft">/ peserta</span>
                         </div>
                         <p class="mt-2 text-xs text-ink-soft">Syarat rombongan: Minimal {{ $package->min_participants }} peserta terdaftar.</p>

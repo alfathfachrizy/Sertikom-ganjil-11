@@ -13,8 +13,9 @@
     <div class="flex min-h-screen flex-col">
         <header class="sticky top-0 z-40 border-b border-line bg-white/95 backdrop-blur">
             <nav x-data="{ open: false }" class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8" aria-label="Navigasi utama">
-                <a href="{{ route('catalog.index') }}" class="shrink-0 font-display text-2xl font-bold tracking-tight text-primary-900">
-                    The Nice <span class="text-primary-600">Park</span>
+                <a href="{{ route('catalog.index') }}" class="flex shrink-0 items-center gap-3 font-display text-2xl font-bold tracking-tight text-primary-900">
+                    <img src="{{ asset('images/logo.jpg') }}" alt="Logo The Nice Park Rumpin" class="h-11 w-11 rounded-full border border-line bg-white object-contain p-0.5">
+                    <span>The Nice <span class="text-primary-600">Park</span></span>
                 </a>
 
                 <div class="hidden items-center gap-6 text-sm font-semibold md:flex">
@@ -79,10 +80,13 @@
             @yield('content')
         </main>
 
-        <footer class="mt-20 border-t border-primary-950 bg-primary-900 text-cream">
+        <footer class="mt-20 border-t border-primary-900 bg-primary-900 text-cream">
             <div class="mx-auto grid max-w-6xl grid-cols-1 gap-8 px-4 py-12 sm:px-6 md:grid-cols-3 lg:px-8">
                 <div class="space-y-3">
-                    <p class="font-display text-2xl font-bold text-white">The Nice <span class="text-sunny-400">Park</span></p>
+                    <div class="flex items-center gap-3">
+                        <img src="{{ asset('images/logo.jpg') }}" alt="Logo The Nice Park Rumpin" class="h-12 w-12 rounded-full bg-white object-contain p-0.5">
+                        <p class="font-display text-2xl font-bold text-white">The Nice <span class="text-sunny-400">Park</span></p>
+                    </div>
                     <p class="text-sm leading-relaxed text-cream/80 max-w-sm">Tempat rekreasi keluarga di Rumpin Bogor dengan wahana seru, mini zoo edukatif, dan area bermain anak.</p>
                 </div>
                 <div class="space-y-3">

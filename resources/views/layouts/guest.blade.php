@@ -13,8 +13,9 @@
     <main class="flex min-h-screen flex-col items-center justify-center px-4 py-12 sm:px-6">
         <div class="w-full max-w-md">
             <div class="mb-8 text-center">
-                <a href="{{ route('catalog.index') }}" class="font-display text-3xl font-bold tracking-tight text-primary-900">
-                    The Nice <span class="text-primary-600">Park</span>
+                <a href="{{ route('catalog.index') }}" class="inline-flex flex-col items-center gap-3 font-display text-2xl font-bold tracking-tight text-primary-900">
+                    <img src="{{ asset('images/logo.jpg') }}" alt="Logo The Nice Park Rumpin" class="h-20 w-20 rounded-full border border-line bg-white object-contain p-1 shadow-sm">
+                    <span>The Nice <span class="text-primary-600">Park</span></span>
                 </a>
             </div>
 
